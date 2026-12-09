@@ -17,7 +17,7 @@ export const ROUTES = {
     SIGN_UP: '/sign-up',
     PAYMENT: '/payment',
     THANK_YOU: '/thank-you',
-    WHOLESALE_REAL_ESTATE: '/services/wholesale-real-estate',
+    LUXURY_REAL_ESTATE_VA_SOLUTIONS: '/services/luxury-real-estate-va-solutions',
     AI_WEB_DEV: '/services/ai-website-development'
   },
   ADMIN: {
