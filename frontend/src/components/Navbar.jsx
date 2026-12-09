@@ -11,7 +11,7 @@ const Navbar = () => {
   const handleNavigation = (path) => {
     // Close mobile menu if open
     setIsOpen(false);
-    
+
     // If we're already on the same page, scroll to top
     if (location.pathname === path) {
       window.scrollTo({
@@ -68,13 +68,13 @@ const Navbar = () => {
           <div className="flex items-center">
             <Link to="/" className="flex items-center space-x-2 group">
               <div className="flex items-center justify-center">
-                <img 
-                  src={Logo} 
+                <img
+                  src={Logo}
                   alt="Tiberius Strategies"
                   className="h-12 md:h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
                 />
               </div>
-              <span 
+              <span
                 className="text-xl font-semibold italic hidden sm:inline"
                 style={{
                   background: 'linear-gradient(to right, #ffffff, #dbeafe)',
@@ -87,7 +87,7 @@ const Navbar = () => {
               </span>
             </Link>
           </div>
-          
+
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-0.5">
             {navLinks.map((link) => {
@@ -105,7 +105,7 @@ const Navbar = () => {
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                         </svg>
                       </span>
-                      <span 
+                      <span
                         className="absolute bottom-0 left-0 w-0 h-0.5 group-hover:w-full transition-all duration-300"
                         style={{
                           background: 'linear-gradient(to right, #60a5fa, #22d3ee)'
@@ -120,10 +120,10 @@ const Navbar = () => {
                         All Services
                       </button>
                       <button
-                        onClick={() => handleNavigation(ROUTES.PUBLIC.WHOLESALE_REAL_ESTATE)}
+                        onClick={() => handleNavigation(ROUTES.PUBLIC.LUXURY_REAL_ESTATE_VA_SOLUTIONS)}
                         className="block px-4 py-2.5 text-sm font-medium text-slate-300 hover:bg-slate-800 hover:text-cyan-400 w-full text-left transition-colors"
                       >
-                        Wholesale Real Estate
+                        LUXURY REAL ESTATE VA SOLUTIONS
                       </button>
                       <button
                         onClick={() => handleNavigation(ROUTES.PUBLIC.AI_WEB_DEV)}
@@ -136,24 +136,25 @@ const Navbar = () => {
                 );
               }
               return (
-              <button
-                key={link.name}
-                onClick={() => handleNavigation(link.path)}
-                className="relative px-3 py-2 rounded text-sm font-medium transition-all duration-300 group bg-transparent border-none cursor-pointer whitespace-nowrap"
-                style={linkHoverStyles}
-              >
-                <span className="text-white/85 group-hover:text-white transition-colors duration-300">
-                  {link.name}
-                </span>
-                <span 
-                  className="absolute bottom-0 left-0 w-0 h-0.5 group-hover:w-full transition-all duration-300"
-                  style={{
-                    background: 'linear-gradient(to right, #60a5fa, #22d3ee)'
-                  }}
-                ></span>
-              </button>
-            )})}
-            
+                <button
+                  key={link.name}
+                  onClick={() => handleNavigation(link.path)}
+                  className="relative px-3 py-2 rounded text-sm font-medium transition-all duration-300 group bg-transparent border-none cursor-pointer whitespace-nowrap"
+                  style={linkHoverStyles}
+                >
+                  <span className="text-white/85 group-hover:text-white transition-colors duration-300">
+                    {link.name}
+                  </span>
+                  <span
+                    className="absolute bottom-0 left-0 w-0 h-0.5 group-hover:w-full transition-all duration-300"
+                    style={{
+                      background: 'linear-gradient(to right, #60a5fa, #22d3ee)'
+                    }}
+                  ></span>
+                </button>
+              )
+            })}
+
             {/* Auth Buttons - Hidden */}
             {/* <div className="flex items-center space-x-2 ml-4 pl-4 border-l border-white/20">
               <button
@@ -217,10 +218,10 @@ const Navbar = () => {
                       onClick={() => setIsOpen(false)}
                     >
                       <span className="ml-2">{link.name}</span>
-                      <svg 
-                        className="ml-auto h-4 w-4 transition-opacity duration-300 opacity-0 group-hover:opacity-100" 
-                        fill="none" 
-                        viewBox="0 0 24 24" 
+                      <svg
+                        className="ml-auto h-4 w-4 transition-opacity duration-300 opacity-0 group-hover:opacity-100"
+                        fill="none"
+                        viewBox="0 0 24 24"
                         stroke="currentColor"
                         style={{ color: '#60a5fa' }}
                       >
@@ -229,11 +230,11 @@ const Navbar = () => {
                     </Link>
                     <div className="pl-6 flex flex-col space-y-1 mt-1 border-l border-white/10 ml-4">
                       <Link
-                        to={ROUTES.PUBLIC.WHOLESALE_REAL_ESTATE}
+                        to={ROUTES.PUBLIC.LUXURY_REAL_ESTATE_VA_SOLUTIONS}
                         className="px-4 py-2.5 rounded-lg text-sm font-medium text-white/70 hover:text-white hover:bg-white/10 hover:pl-6 transition-all duration-300"
                         onClick={() => setIsOpen(false)}
                       >
-                        Wholesale Real Estate
+                        LUXURY REAL ESTATE VA SOLUTIONS
                       </Link>
                       <Link
                         to={ROUTES.PUBLIC.AI_WEB_DEV}
@@ -247,37 +248,38 @@ const Navbar = () => {
                 );
               }
               return (
-              <Link
-                key={link.name}
-                to={link.path}
-                className="flex items-center px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 hover:pl-6 group"
-                style={{
-                  color: 'rgba(255, 255, 255, 0.9)',
-                  backgroundColor: 'transparent'
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.1)';
-                  e.currentTarget.style.color = '#ffffff';
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.backgroundColor = 'transparent';
-                  e.currentTarget.style.color = 'rgba(255, 255, 255, 0.9)';
-                }}
-                onClick={() => setIsOpen(false)}
-              >
-                <span className="ml-2">{link.name}</span>
-                <svg 
-                  className="ml-auto h-4 w-4 transition-opacity duration-300 opacity-0 group-hover:opacity-100" 
-                  fill="none" 
-                  viewBox="0 0 24 24" 
-                  stroke="currentColor"
-                  style={{ color: '#60a5fa' }}
+                <Link
+                  key={link.name}
+                  to={link.path}
+                  className="flex items-center px-4 py-3 rounded-lg text-base font-medium transition-all duration-300 hover:pl-6 group"
+                  style={{
+                    color: 'rgba(255, 255, 255, 0.9)',
+                    backgroundColor: 'transparent'
+                  }}
+                  onMouseEnter={(e) => {
+                    e.currentTarget.style.backgroundColor = 'rgba(255, 255, 255, 0.1)';
+                    e.currentTarget.style.color = '#ffffff';
+                  }}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.backgroundColor = 'transparent';
+                    e.currentTarget.style.color = 'rgba(255, 255, 255, 0.9)';
+                  }}
+                  onClick={() => setIsOpen(false)}
                 >
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                </svg>
-              </Link>
-            )})}
-            
+                  <span className="ml-2">{link.name}</span>
+                  <svg
+                    className="ml-auto h-4 w-4 transition-opacity duration-300 opacity-0 group-hover:opacity-100"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    style={{ color: '#60a5fa' }}
+                  >
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                  </svg>
+                </Link>
+              )
+            })}
+
             {/* Mobile Auth Links - Hidden */}
             {/* <div className="pt-4 mt-4 border-t border-white/20 space-y-2">
               <Link

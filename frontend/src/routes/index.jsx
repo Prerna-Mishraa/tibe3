@@ -109,7 +109,7 @@ const router = createBrowserRouter([
         element: <LazyPage Page={ThankYou} />,
       },
       {
-        path: 'services/wholesale-real-estate',
+        path: 'services/luxury-real-estate-va-solutions',
         element: <LazyPage Page={WholesaleRealEstate} />,
       },
       {
