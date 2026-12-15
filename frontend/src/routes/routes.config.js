@@ -17,7 +17,8 @@ export const ROUTES = {
     SIGN_UP: '/sign-up',
     PAYMENT: '/payment',
     THANK_YOU: '/thank-you',
-    LUXURY_REAL_ESTATE_VA_SOLUTIONS: '/services/luxury-real-estate-va-solutions',
+    // Temporarily disabled: Luxury Real Estate VA Solutions page (uncomment to restore)
+    // LUXURY_REAL_ESTATE_VA_SOLUTIONS: '/services/luxury-real-estate-va-solutions',
     AI_WEB_DEV: '/services/ai-website-development'
   },
   ADMIN: {
