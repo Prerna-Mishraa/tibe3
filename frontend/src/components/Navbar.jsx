@@ -119,12 +119,13 @@ const Navbar = () => {
                       >
                         All Services
                       </button>
-                      <button
+                      {/* Temporarily disabled: Luxury Real Estate VA Solutions page (uncomment to restore) */}
+                      {/* <button
                         onClick={() => handleNavigation(ROUTES.PUBLIC.LUXURY_REAL_ESTATE_VA_SOLUTIONS)}
                         className="block px-4 py-2.5 text-sm font-medium text-slate-300 hover:bg-slate-800 hover:text-cyan-400 w-full text-left transition-colors"
                       >
                         LUXURY REAL ESTATE VA SOLUTIONS
-                      </button>
+                      </button> */}
                       <button
                         onClick={() => handleNavigation(ROUTES.PUBLIC.AI_WEB_DEV)}
                         className="block px-4 py-2.5 text-sm font-medium text-slate-300 hover:bg-slate-800 hover:text-cyan-400 w-full text-left transition-colors"
@@ -229,13 +230,14 @@ const Navbar = () => {
                       </svg>
                     </Link>
                     <div className="pl-6 flex flex-col space-y-1 mt-1 border-l border-white/10 ml-4">
-                      <Link
+                      {/* Temporarily disabled: Luxury Real Estate VA Solutions page (uncomment to restore) */}
+                      {/* <Link
                         to={ROUTES.PUBLIC.LUXURY_REAL_ESTATE_VA_SOLUTIONS}
                         className="px-4 py-2.5 rounded-lg text-sm font-medium text-white/70 hover:text-white hover:bg-white/10 hover:pl-6 transition-all duration-300"
                         onClick={() => setIsOpen(false)}
                       >
                         LUXURY REAL ESTATE VA SOLUTIONS
-                      </Link>
+                      </Link> */}
                       <Link
                         to={ROUTES.PUBLIC.AI_WEB_DEV}
                         className="px-4 py-2.5 rounded-lg text-sm font-medium text-white/70 hover:text-white hover:bg-white/10 hover:pl-6 transition-all duration-300"

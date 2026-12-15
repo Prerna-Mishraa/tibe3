@@ -22,7 +22,8 @@ const Login = lazy(() => import('../pages/Login'));
 const SignUp = lazy(() => import('../pages/SignUp'));
 const Payment = lazy(() => import('../pages/Payment'));
 const ThankYou = lazy(() => import('../pages/ThankYou'));
-const WholesaleRealEstate = lazy(() => import('../pages/WholesaleRealEstate'));
+// Temporarily disabled: Luxury Real Estate VA Solutions page (uncomment to restore)
+// const WholesaleRealEstate = lazy(() => import('../pages/WholesaleRealEstate'));
 const AIWebDevelopment = lazy(() => import('../pages/AIWebDevelopment'));
 
 const LazyPage = ({ Page }) => (
@@ -108,10 +109,11 @@ const router = createBrowserRouter([
         path: 'thank-you',
         element: <LazyPage Page={ThankYou} />,
       },
-      {
-        path: 'services/luxury-real-estate-va-solutions',
-        element: <LazyPage Page={WholesaleRealEstate} />,
-      },
+      // Temporarily disabled: Luxury Real Estate VA Solutions page (uncomment to restore)
+      // {
+      //   path: 'services/luxury-real-estate-va-solutions',
+      //   element: <LazyPage Page={WholesaleRealEstate} />,
+      // },
       {
         path: 'services/ai-website-development',
         element: <LazyPage Page={AIWebDevelopment} />,
